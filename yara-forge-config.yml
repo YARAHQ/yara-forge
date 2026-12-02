@@ -100,9 +100,9 @@ yara_repositories:
      quality: 70
      branch: "main"
      path: "Yara"
-   - name: "RussianPanda"
-     url: "https://github.com/RussianPanda95/Yara-Rules"
-     author: "RussianPanda"
+   - name: "PandaRe9x aka RussianPanda"
+     url: "https://github.com/pandare9x/Yara-Rules/"
+     author: "PandaRe9x aka RussianPanda"
      quality: 85
      branch: "main"
 
